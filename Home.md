@@ -1,1 +1,1 @@
-Welcome to the PointBlankStudio wiki!
+Welcome to the Better Systems wiki!
