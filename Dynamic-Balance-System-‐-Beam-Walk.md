@@ -1,9 +1,8 @@
 # Hello! And welcome to the one of the Traversal Series product documentation - **Balance Movement**!
-**This is opening of the series, so please don't judge lack of the information at this time, i'm working on this part.**
 
 
 # 1. Integration into existing project 
-### To migrate the system inot existing project, all you need to do is - 
+### To migrate the system into an existing project, all you need to do is - 
 * ### Add the new Object channel for Beam in Collision. Migrate all the content of the Traversal Balance System
 
 ![image](https://github.com/user-attachments/assets/7b46e585-b7fd-40e2-af91-44b8796328fa)
