@@ -1,7 +1,6 @@
 # 1. Integration into existing project 
-### Enable Motion Warping plugin in the new project
+### Enable Motion Warping plugin in the new project / Plugin should enable it by default
 ![image](https://github.com/user-attachments/assets/d74315ed-d86a-4558-8dbc-c11705d5bf01)
-* ### Add Dynamic Climb and Vault to the Project
 * ### Add Traversal Dynamic Vault Climb Component to the Character
 ![image](https://github.com/user-attachments/assets/d7a6ffb9-9096-4125-bfe0-21d40c9c0688)
 * ### Inside the Traversal_MainComponent change the IA_Move to your own Input Action
